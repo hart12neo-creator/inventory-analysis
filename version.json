@@ -1,9 +1,9 @@
 {
- "version": "1.0.1",
- "notes": "Passwords can now be 4 characters or longer.",
+ "version": "1.0.2",
+ "notes": "The app now stays open for 6 hours. You can change this under Auto-Lock.",
  "files": {
   "app.css": "8ecb3c064c9d1654b2128ce4726539bcc74080b474466c01f53fdf177eba285b",
-  "app.js": "6cedfa369af3bfbdfc4a5743cb250a8c60a9af7b96c68051f6643828a2aee54d",
+  "app.js": "6f1f59415c7e56cddf3a588c2ccd72f7431b7d1599aef9b612da985d42c3b5ba",
   "icon-192.png": "a86beca1aaf70524cfabb3655c798e38664b756428a8e14af41ed389e1a63842",
   "icon-512.png": "695932124c82a5d8c2e6b4a26b773c4532c7d0a406ca0fca7889f6a98a23b74a",
   "index.html": "c064f8b2bae0e1e42ebeed4e0fa80f860299aec18d9a0dee6309207c7c677d7d",
