@@ -1,9 +1,9 @@
 {
- "version": "1.0.0",
- "notes": "",
+ "version": "1.0.1",
+ "notes": "Passwords can now be 4 characters or longer.",
  "files": {
   "app.css": "8ecb3c064c9d1654b2128ce4726539bcc74080b474466c01f53fdf177eba285b",
-  "app.js": "801a540203d3a748ecc4c5332a2df56345da693bbe20b0104147370bfe9a945c",
+  "app.js": "6cedfa369af3bfbdfc4a5743cb250a8c60a9af7b96c68051f6643828a2aee54d",
   "icon-192.png": "a86beca1aaf70524cfabb3655c798e38664b756428a8e14af41ed389e1a63842",
   "icon-512.png": "695932124c82a5d8c2e6b4a26b773c4532c7d0a406ca0fca7889f6a98a23b74a",
   "index.html": "c064f8b2bae0e1e42ebeed4e0fa80f860299aec18d9a0dee6309207c7c677d7d",
